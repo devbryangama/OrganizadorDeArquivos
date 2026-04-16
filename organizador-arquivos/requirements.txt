@@ -1,0 +1,15 @@
+# Dependências do Projeto
+
+# Não há dependências externas necessárias!
+# Usa apenas bibliotecas padrão do Python:
+# - pathlib
+# - shutil
+# - subprocess
+# - tempfile
+# - collections
+
+# Dependências de desenvolvimento (opcional):
+# pytest==7.0.0          # Testes
+# black==22.0.0          # Formatação
+# flake8==4.0.0          # Linting
+# mypy==0.931            # Type checking

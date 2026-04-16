@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "organizador-arquivos"
+version = "1.0.0"
+description = "Organizador inteligente de arquivos em pastas por tipo"
+readme = "README.md"
+requires-python = ">=3.6"
+license = {text = "MIT"}
+authors = [
+    {name = "Seu Nome", email = "seu.email@exemplo.com"}
+]
+keywords = [
+    "organizador",
+    "arquivos",
+    "automação",
+    "file-organizer",
+    "python"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: End Users/Desktop",
+    "Topic :: System :: File Systems",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.6",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Natural Language :: Portuguese (Brazilian)",
+]
+
+[project.urls]
+Homepage = "https://github.com/seu-usuario/organizador-arquivos"
+Documentation = "https://github.com/seu-usuario/organizador-arquivos#readme"
+Repository = "https://github.com/seu-usuario/organizador-arquivos.git"
+Issues = "https://github.com/seu-usuario/organizador-arquivos/issues"
+
+[project.scripts]
+organizador-arquivos = "organizador_arquivos.main:main"
+
+[tool.setuptools]
+packages = ["organizador_arquivos"]
+
+[tool.setuptools.package-dir]
+"" = "src"
+
+[tool.black]
+line-length = 100
+target-version = ['py36']
+
+[tool.isort]
+profile = "black"
+line_length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py", "*_test.py"]
+
+[tool.mypy]
+python_version = "3.6"
+warn_return_any = true
+warn_unused_configs = true

@@ -1,0 +1,63 @@
+# Arquivos e pastas ignoradas pelo Git
+
+# Pycache e compilados
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+*.pyo
+*.egg
+
+# Ambiente virtual
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# Teste
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+*.cover
+
+# Distribuição
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Pastas de teste
+Teste-Organizador-Arquivos/
+test_folder/
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Variáveis de ambiente
+.env
+.env.local
+.env.*.local
+
+# Linting
+.flake8
+.pylint
+
+# Type checking
+.mypy_cache/
+
+# Documentação
+site/
+docs/_build/
